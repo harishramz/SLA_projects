@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            display:flex;
+            flex-direction: column;
+            min-height: 100vh;
+        }
+        .head{
+            display: flex;
+            background-color: blue;
+            justify-content: center;
+            align-items: center;
+        }
+        .navi{
+            display: flex;
+            flex: 1;
+        }
+        nav{
+            background-color: gray;
+            width:250px;
+            height:550px;
+            padding:35px;
+        }
+        nav ul{
+            list-style-type: none;
+            margin-top: 10px;
+        }
+        section{
+            background-color: burlywood;
+            flex:1;
+            padding: 20px;
+
+        }
+    </style>
+</head>
+<body>
+    <header class="head"><h1>my new website</h1></header>
+    <div class="navi">
+    <nav>
+        <h1>menues</h1>
+        <ul>
+            <li>book</li>
+            <li>notes</li>
+            <li>comics</li>
+            <li>news paper</li>
+            <li>test</li>
+        </ul>
+    </nav>
+    <section>
+        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Dolore veniam reiciendis deserunt velit repudiandae cum.</p>
+    </section>
+    </div>
+</body>
+</html>

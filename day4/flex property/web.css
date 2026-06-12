@@ -1,0 +1,28 @@
+.nav{
+    display: flex;
+    gap:10px;
+    justify-content: center;
+    align-items: center;
+}
+ul{
+    display:flex;
+    gap:50px;
+    list-style-type:none;
+}
+a{
+     text-decoration: none;
+}
+#main{
+    display: flex;
+}
+#left{
+    display: flex;
+    justify-content: left;
+    width: 600px;
+    height: 600px;
+    margin-top: 30px;
+}
+#right{                                                                                                                                                                                                                                                                                                                                                                                                 1
+    justify-content: right;
+
+}

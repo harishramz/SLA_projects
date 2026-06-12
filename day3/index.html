@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width , initial-scale=1.0">
+        <title>Task</title>
+        <style>
+            #grid{
+                display:grid;
+                background-color: antiquewhite;
+                grid-template-areas:
+                'header header header'
+                'nav article article'
+                'nav footer ads';
+                grid-template-columns: 200px 1fr 200px;
+                grid-template-rows: 95px 1fr 80px;  
+                gap: 10px;
+                min-height: 100vh; 
+            }
+            header,nav,article,div,footer{
+                padding: 15px;
+                text-align: center;
+            }
+            #hed{
+                background-color: blueviolet;
+                grid-area: header;
+            }
+            #navi{
+                background-color: brown;
+                grid-area: nav;
+            }
+            #art{
+                background-color: chartreuse;
+                grid-area: article;
+            }
+            #ads{
+                background-color: aqua;
+                grid-area:ads;
+            }
+            #foot{
+                background-color: chocolate;
+                grid-area: footer;
+            }
+        </style>
+    </head>
+    <body>
+        <div id="grid">
+        <header id="hed">header</header>
+        <nav id="navi">navigate</nav>
+        <article id="art">Article</article>
+        <div id="ads">ads</div>
+        <footer id="foot">footer</footer>
+        </div>
+    </body>
+</html>

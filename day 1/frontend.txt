@@ -1,0 +1,16 @@
+html : the html is a structure of the website . which used by skeleton of the web pages and then without html we never will create a web pages.
+	the full form of the html is hyper text markup language , the basic structures are head , body , footer. then its not a programming language.
+	it is a structural language.  html file used tags for creating web pages. enclosed by the angular brackets .
+	
+example : <!DOCTYPE html> ---> which is denoted by the version : html5
+	  <html>
+	  <head>
+	  <title> Harish from karur </title>
+	  <meta ="value" content ="this is the html">
+	  <head/>
+	  <body>
+	  <h1></h1>
+	  <h2></h2>
+	  </body>
+	  
+	  

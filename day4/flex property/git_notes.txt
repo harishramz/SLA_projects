@@ -1,0 +1,10 @@
+Initialise: git init 
+Check_files
+git_status: 
+add files:
+git add.
+what if does:
+git git_status
+commit file :
+git:commit -m"first commit"
+connect git hub repository
